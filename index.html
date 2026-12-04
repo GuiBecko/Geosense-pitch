@@ -409,26 +409,69 @@ body.ov .frame.cur{box-shadow:0 0 0 10px var(--ink)}
 #s4 .facts b{color:var(--fg);font-weight:600}
 #s4 .facts .ic{width:32px;height:32px;color:var(--p-txt)}
 
-/* 05 preço */
-#s5 .price .tr{grid-template-columns:150px 1fr 1fr;min-height:92px}
-#s5 .price .tr.th span{font:600 26px var(--sans);color:var(--mut)}
-#s5 .price .k{font:600 32px var(--mono);color:var(--fg)}
-#s5 .price .v{font:500 34px var(--sans);font-variant-numeric:tabular-nums}
-#s5 .price .hi{box-shadow:0 0 0 3px var(--p),var(--glass-shadow)}
-#s5 .rule{padding:32px 38px;border-radius:30px}
-#s5 .rule p{font:400 28px/1.4 var(--sans);margin-top:10px}
-#s5 .rule b{font-weight:600}
-#s5 .ink-card .lbl{color:var(--p-2)}
-#s5 .cost{font:600 60px/1.1 var(--sans)!important;letter-spacing:-.03em;color:var(--paper)}
-#s5 .dim{color:var(--on-dark)}
+/* 07 preço */
+#s7 .price .tr{grid-template-columns:150px 1fr 1fr;min-height:92px}
+#s7 .price .tr.th span{font:600 26px var(--sans);color:var(--mut)}
+#s7 .price .k{font:600 32px var(--mono);color:var(--fg)}
+#s7 .price .v{font:500 34px var(--sans);font-variant-numeric:tabular-nums}
+#s7 .price .hi{box-shadow:0 0 0 3px var(--p),var(--glass-shadow)}
+#s7 .rule{padding:32px 38px;border-radius:30px}
+#s7 .rule p{font:400 28px/1.4 var(--sans);margin-top:10px}
+#s7 .rule b{font-weight:600}
+#s7 .ink-card .lbl{color:var(--p-2)}
+#s7 .cost{font:600 60px/1.1 var(--sans)!important;letter-spacing:-.03em;color:var(--paper)}
+#s7 .dim{color:var(--on-dark)}
 
-/* 06 fecho */
-#s6 h1{top:180px}
-#s6 .lead{top:600px}
-#s6 .cta{position:absolute;left:120px;top:740px;display:flex;gap:18px}
-#s6 .cta span{height:80px;padding:0 36px;border-radius:999px;display:grid;place-items:center;font:600 32px var(--sans)}
-#s6 .cta .pilot{background:var(--p);color:var(--ink)}
-#s6 .cta .q{background:var(--night-card);color:var(--paper);box-shadow:0 0 0 1px var(--night-well)}
+/* 09 fecho */
+#s9 h1{top:180px}
+#s9 .lead{top:600px}
+#s9 .cta{position:absolute;left:120px;top:740px;display:flex;gap:18px}
+#s9 .cta span{height:80px;padding:0 36px;border-radius:999px;display:grid;place-items:center;font:600 32px var(--sans)}
+#s9 .cta .pilot{background:var(--p);color:var(--ink)}
+#s9 .cta .q{background:var(--night-card);color:var(--paper);box-shadow:0 0 0 1px var(--night-well)}
+
+/* sem transições: nada anima ao entrar nem entre slides */
+.enter .a,.enter .ln>.lw,.enter .draw,.enter .stamp,.enter .track .rail b,.enter .orb{animation:none!important}
+.js .st{transition:none}
+.sim{position:absolute;right:120px;bottom:118px;font:500 20px var(--mono);color:var(--faint)}
+.dk .sim{color:var(--mut-dk)}
+
+/* 05 validação */
+#s5 .kpi{display:grid;grid-template-columns:200px minmax(0,1fr) auto;align-items:center;gap:20px;padding:22px 30px;border-radius:26px}
+#s5 .kpi b{font:600 76px/1 var(--sans);letter-spacing:-.04em;color:var(--fg)}
+#s5 .kpi span{font:500 28px/1.25 var(--sans)}
+#s5 .kpi small{display:block;margin-top:4px;font:400 22px var(--mono);color:var(--mut)}
+#s5 .bars{padding:34px 38px;border-radius:30px;display:flex;flex-direction:column;gap:22px}
+#s5 .bar{display:grid;grid-template-columns:150px minmax(0,1fr) 70px;align-items:center;gap:16px;font:500 26px var(--sans)}
+#s5 .bar i{display:block;height:26px;border-radius:13px;background:linear-gradient(90deg,var(--pin) var(--v),var(--well-lt) var(--v))}
+#s5 .bar.hot i{background:linear-gradient(90deg,var(--p) var(--v),var(--well-lt) var(--v))}
+#s5 .bar b{font:600 26px var(--mono);text-align:right}
+
+/* 06 mercado */
+#s6 .rings{position:absolute;left:150px;top:400px;width:540px;height:540px}
+#s6 .rings circle{stroke:var(--white);stroke-width:4}
+#s6 .r1{fill:var(--p-soft)}#s6 .r2{fill:var(--p-2)}#s6 .r3{fill:var(--night)}
+#s6 .rings text{font:600 30px var(--mono);text-anchor:middle;fill:var(--ink)}
+#s6 .rings text:last-of-type{fill:var(--paper)}
+#s6 .mkt{position:absolute;left:820px;right:120px;top:400px;display:flex;flex-direction:column;gap:30px}
+#s6 .row{display:flex;gap:24px;align-items:flex-start}
+#s6 .row .dot{width:28px;height:28px;margin-top:6px}
+#s6 .dot.t{background:var(--p-soft);box-shadow:inset 0 0 0 2px var(--p)}#s6 .dot.s2{background:var(--p-2)}#s6 .dot.s3{background:var(--night)}
+#s6 .row h2{margin-top:6px;font:600 54px/1.05 var(--sans);letter-spacing:-.03em}
+#s6 .row p:not(.lbl){margin-top:6px;font:400 25px/1.35 var(--sans);color:var(--mut)}
+
+/* 08 economia */
+#s8 .cmp{padding:38px 44px;border-radius:32px;min-height:400px}
+#s8 .ink-card .lbl{color:var(--p-2)}
+#s8 .hot-card .lbl{color:var(--ink)}
+#s8 .num{margin-top:14px;font:600 104px/1 var(--sans);letter-spacing:-.05em}
+#s8 .cmp p:not(.lbl):not(.num){margin-top:14px;font:400 28px/1.35 var(--sans)}
+#s8 .ink-card p:not(.lbl):not(.num){color:var(--on-dark)}
+#s8 .cmp ul{margin-top:22px;padding-left:28px;font:400 25px/1.5 var(--sans)}
+#s8 .ink-card ul{color:var(--on-dark)}
+#s8 .save{position:absolute;left:120px;right:120px;top:860px;font:400 28px/1.4 var(--sans);color:var(--mut)}
+#s8 .save b{color:var(--fg);font-weight:600}
+#s8 .sim{bottom:112px}
 
 
 
@@ -640,8 +683,47 @@ html.pdf .ui,.pdf .ui{display:none!important}
   </div>
 </section>
 
-<!-- ═════════════ 05 · Quanto custa ═════════════ -->
-<section class="slide lt" id="s5" data-sec="Quanto custa" data-title="R$ 250 por mês para cuidar de um talhão"
+<!-- ═════════════ 05 · Validação ═════════════ -->
+<section class="slide lt" id="s5" data-sec="Validação" data-title="29 produtores de Joinville pediram para entrar"
+ data-notes="(~35 s) DADOS SIMULADOS para o pitch. Ouvimos 48 produtores em Pirabeiraba e no Distrito Sede, em Joinville. 29 se inscreveram no piloto, acima da meta de 20. 12% de quem clicou no link se inscreveu (meta 10%). 58% aceitam pagar R$ 150 ou mais por mês (meta 50%). E a maior preocupação é justamente o granizo. [avança]">
+  <div class="hd"><p class="kick">Validação com produtores de Joinville</p><h1 class="title" data-split="29 produtores já pediram|para entrar no piloto"></h1></div>
+  <div class="bd split" style="top:420px;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px">
+    <div class="stack" style="gap:16px">
+      <div class="kpi card"><b>29</b><span>inscritos no piloto<small>meta: 20</small></span><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg></span></div>
+      <div class="kpi card"><b>12%</b><span>de quem clicou se inscreveu<small>meta: 10%</small></span><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg></span></div>
+      <div class="kpi card"><b>58%</b><span>pagariam R$ 150 ou mais/mês<small>meta: 50%</small></span><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg></span></div>
+    </div>
+    <div class="card bars">
+      <p class="mono lbl">Maior preocupação · 48 entrevistas</p>
+      <div class="bar hot"><span>Granizo</span><i style="--v:38%"></i><b>38%</b></div>
+      <div class="bar"><span>Seca</span><i style="--v:27%"></i><b>27%</b></div>
+      <div class="bar"><span>Geada</span><i style="--v:21%"></i><b>21%</b></div>
+      <div class="bar"><span>Solo ácido</span><i style="--v:14%"></i><b>14%</b></div>
+    </div>
+  </div>
+  <p class="sim">Dados simulados · Pirabeiraba e Distrito Sede, Joinville</p>
+</section>
+
+<!-- ═════════════ 06 · Mercado ═════════════ -->
+<section class="slide lt" id="s6" data-sec="Mercado" data-title="Mercado: TAM, SAM e SOM"
+ data-notes="(~35 s) TAM: Santa Catarina tem cerca de 183 mil propriedades rurais (IBGE, Censo Agro 2017). Com o ticket do produtor médio, 9 talhões a R$ 810 por mês, ou R$ 9.720 por ano, são cerca de R$ 1,8 bilhão por ano. SAM: o Norte catarinense, com cerca de 12 mil propriedades com lavoura exposta ao clima, premissa da equipe: R$ 117 milhões por ano. SOM: 300 propriedades em Joinville e região em 3 anos, 2,5% do SAM: R$ 2,9 milhões por ano de receita recorrente. [avança]">
+  <div class="hd"><p class="kick">Mercado</p><h1 class="title" data-split="R$ 1,8 bi por ano em SC,|começando por Joinville"></h1></div>
+  <svg class="rings" viewBox="0 0 560 560" aria-hidden="true">
+    <circle class="r1" cx="280" cy="280" r="276"/>
+    <circle class="r2" cx="280" cy="372" r="184"/>
+    <circle class="r3" cx="280" cy="468" r="88"/>
+    <text x="280" y="96">TAM</text><text x="280" y="270">SAM</text><text x="280" y="478">SOM</text>
+  </svg>
+  <div class="mkt">
+    <div class="row"><span class="dot t"></span><div><p class="mono lbl">TAM · Santa Catarina</p><h2>R$ 1,78 bi/ano</h2><p>183 mil propriedades rurais (IBGE, Censo Agro 2017) × R$ 9.720/ano</p></div></div>
+    <div class="row"><span class="dot s2"></span><div><p class="mono lbl">SAM · Norte catarinense</p><h2>R$ 117 mi/ano</h2><p>~12 mil propriedades com lavoura exposta ao clima</p></div></div>
+    <div class="row"><span class="dot s3"></span><div><p class="mono lbl">SOM · Joinville e região, 3 anos</p><h2>R$ 2,9 mi/ano</h2><p>300 propriedades, 2,5% do SAM</p></div></div>
+  </div>
+  <p class="sim">Ticket: produtor médio com 9 talhões, R$ 810/mês · SAM e SOM são premissas da equipe</p>
+</section>
+
+<!-- ═════════════ 07 · Quanto custa ═════════════ -->
+<section class="slide lt" id="s7" data-sec="Quanto custa" data-title="R$ 250 por mês para cuidar de um talhão"
  data-notes="(~50 s) Implantação mais mensalidade. O kit básico tem estação, gateway e um talhão: R$ 3.000 e R$ 250 por mês. Cada talhão a mais soma R$ 875 e R$ 70 por mês. Com 9 talhões, o produtor médio paga R$ 810 por mês. As peças do kit básico custam R$ 1.900 a 2.300 em lojas de fora, sem frete e impostos (dólar a ~R$ 5,10 em out/2026). O piloto vai testar o preço: a meta é que metade dos inscritos aceite pagar R$ 150 ou mais por mês. [avança]">
   <div class="hd"><p class="kick a">Quanto custa</p><h1 class="title" data-split="R$ 250 por mês|para cuidar de um talhão"></h1></div>
   <div class="bd split" style="top:420px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px">
@@ -658,8 +740,30 @@ html.pdf .ui,.pdf .ui{display:none!important}
   </div>
 </section>
 
-<!-- ═════════════ 06 · Fecho ═════════════ -->
-<section class="slide dk frase" id="s6" data-sec="Encerramento" data-title="Na próxima tempestade, ele fica sabendo antes"
+<!-- ═════════════ 08 · Economia ═════════════ -->
+<section class="slide lt" id="s8" data-sec="Economia" data-title="Prevenir sai mais barato que remediar"
+ data-notes="(~40 s) Simulação para o Seu Valdir: 3 talhões, safra estimada em R$ 60 mil por ano (premissa). Um granizo que leve 30% da safra custa R$ 18 mil, fora o replantio e a janela de venda perdida. A Epagri registra perdas de até 85% em lavouras atingidas por granizo. A Geosense para 3 talhões custa R$ 4.750 de implantação mais R$ 390 por mês: R$ 9.430 no primeiro ano. Evitar uma perda dessas paga o primeiro ano inteiro e ainda sobra. Ressalva: o alerta dá tempo de agir (cobrir, colher antes), mas não garante perda zero. [avança]">
+  <div class="hd"><p class="kick">Quanto economiza</p><h1 class="title" data-split="Prevenir sai mais barato|que remediar"></h1></div>
+  <div class="bd g2" style="top:420px;bottom:auto">
+    <div class="ink-card cmp">
+      <p class="mono lbl">Remediar · um granizo</p>
+      <p class="num">R$ 18.000</p>
+      <p>30% de uma safra de R$ 60 mil</p>
+      <ul><li>Mais replantio e insumo de novo</li></ul>
+    </div>
+    <div class="hot-card cmp">
+      <p class="mono lbl">Prevenir · Geosense, 3 talhões</p>
+      <p class="num">R$ 9.430</p>
+      <p>no 1º ano, com a implantação</p>
+      <ul><li>Depois, R$ 4.680 por ano</li></ul>
+    </div>
+  </div>
+  <p class="save"><b>Uma perda evitada paga o 1º ano e sobra R$ 8.570.</b> Granizo pode levar até 85% da safra (Epagri).</p>
+  <p class="sim">Simulação: Seu Valdir, 3 talhões, safra estimada em R$ 60 mil/ano</p>
+</section>
+
+<!-- ═════════════ 09 · Fecho ═════════════ -->
+<section class="slide dk frase" id="s9" data-sec="Encerramento" data-title="Na próxima tempestade, ele fica sabendo antes"
  data-cable="M2080 260 C 1600 300, 1300 600, 1000 820 S 300 1100, -140 960"
  data-notes="(~40 s) Volte ao Seu Valdir. Na próxima tempestade, o aviso chega à tarde, com o que fazer. É isso que a Geosense entrega: dados do campo, em linguagem simples, para decidir melhor. Convide quem tem lavoura para o piloto e abra para perguntas.">
   <h1 data-split="Na próxima tempestade,|o Seu Valdir|fica sabendo antes."></h1>
@@ -731,7 +835,7 @@ html.pdf .ui,.pdf .ui{display:none!important}
   root.classList.add('js');
   const cfg = body.dataset;
   const slides = $$('.slide'), N = slides.length;
-  const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const reduce = () => true;
   const pad2 = n => String(n).padStart(2, '0');
   const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const tok = n => getComputedStyle(root).getPropertyValue(n).trim();
